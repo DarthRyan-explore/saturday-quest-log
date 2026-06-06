@@ -1,0 +1,17 @@
+{
+  "short_name": "WoW Quest Log",
+  "name": "Warcraft Saturday Quest Log & Chore Tracker",
+  "description": "A gamified fantasy tracker for chores, tasks, and groceries with RPG progress.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": ".",
+  "background_color": "#0c0a09",
+  "theme_color": "#78350f",
+  "display": "standalone",
+  "orientation": "portrait"
+}
