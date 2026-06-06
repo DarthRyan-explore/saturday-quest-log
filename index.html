@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    
+    <!-- PWA iOS Home Screen Support -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="WoW Quest Log" />
+    
+    <!-- Manifest for Android/iOS PWAs -->
+    <link rel="manifest" href="./manifest.json" />
+    
+    <title>Warcraft Saturday Quest Log</title>
+    <script>
+      // Safe fallback declarations for host-injected environment variables
+      if (typeof window.__firebase_config === 'undefined') {
+        window.__firebase_config = JSON.stringify({
+          apiKey: "mock-api-key",
+          authDomain: "mock-auth-domain",
+          projectId: "mock-project-id",
+          storageBucket: "mock-storage-bucket-id",
+          messagingSenderId: "mock-sender-id",
+          appId: "mock-app-id"
+        });
+      }
+      
+      // Let's copy it to a global variable as expected by the React script
+      if (typeof window.__app_id === 'undefined') {
+        window.__app_id = "wow-quest-tracker";
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-BhVrqT6d.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-VtXR9-BP.css">
+  </head>
+  <body class="bg-stone-950 text-amber-100 font-sans select-none antialiased">
+    <div id="root"></div>
+  </body>
+</html>
